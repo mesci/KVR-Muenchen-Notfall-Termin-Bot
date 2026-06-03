@@ -1,0 +1,32 @@
+TELEGRAM_BOT_TOKEN = "YOUR_BOT_TOKEN"
+TELEGRAM_CHAT_ID = "YOUR_GROUP_CHAT_ID"
+
+FIRST_NAME = ""
+LAST_NAME = ""
+EMAIL = ""
+PHONE = ""
+
+DATE_OF_BIRTH = ""
+BIRTH_COUNTRY = ""
+BIRTH_PLACE = ""
+NATIONALITY = ""
+PASSPORT_NUMBER = ""
+
+ADDRESS_STREET = ""
+ADDRESS_ZIP = ""
+ADDRESS_CITY = "München"
+
+NOTE = ""
+
+EMERGENCY_DOCUMENT_PATH = ""
+
+MIN_DELAY_SECONDS = 15
+MAX_DELAY_SECONDS = 30
+
+DRY_RUN = True
+HEADLESS = False
+
+BOOKING_URL = "https://stadt.muenchen.de/en/buergerservice/terminvereinbarung.html"
+SERVICE_NAME = "Notfall-Hilfe Aufenthaltstitel – Studierende"
+
+DEEPSEEK_API_KEY = ""

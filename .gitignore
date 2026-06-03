@@ -1,0 +1,8 @@
+venv/
+browser_data/
+__pycache__/
+*.pyc
+*.log
+*.png
+*.pdf
+.DS_Store
